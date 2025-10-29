@@ -1,6 +1,5 @@
 jo.framework:registerUseItem(Config.items.pomade, true, function(source)
 	local skin = jo.framework:getUserSkin(source)
-	TriggerEvent("print", skin.hair)
 	if not skin.hair then
 		jo.notif.rightError(source, Lang.noHair)
 		return
