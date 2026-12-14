@@ -1,7 +1,7 @@
 author "JUMP ON studios : https://jumpon-studios.com"
 documentation "https://docs.jumpon-studios.com"
-version "1.0.0"
-package_id "3"
+version "1.0.1"
+package_id "7877954"
 
 fx_version "cerulean"
 
